@@ -1,20 +1,16 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
+import { View } from 'react-native';
+import estilos1 from './src/styleSheet/estilos1';
+import Cabecalho from './src/componentes/Cabecalho';
+import Conteudo from './src/componentes/Conteudo';
+import Rodape from './src/componentes/Rodape';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+    <View style={estilos1.fundo}>
+      <Cabecalho />
+      <Conteudo />
+      <Rodape />
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});

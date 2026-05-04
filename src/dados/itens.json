@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Armas",
+    "data": [
+      { "id": "1", "nome": "Espada Longa", "material": "Aço Temperado", "peso": "3.5kg", "raridade": "Comum" },
+      { "id": "2", "nome": "Machado de Guerra", "material": "Ferro Forjado", "peso": "5.2kg", "raridade": "Incomum" },
+      { "id": "3", "nome": "Lança de Cavaleiro", "material": "Carvalho + Aço", "peso": "2.8kg", "raridade": "Comum" },
+      { "id": "4", "nome": "Arco Longo", "material": "Teixo", "peso": "1.2kg", "raridade": "Incomum" }
+    ]
+  },
+  {
+    "title": "Armaduras",
+    "data": [
+      { "id": "5", "nome": "Cota de Malha", "material": "Anéis de Ferro", "peso": "12kg", "raridade": "Comum" },
+      { "id": "6", "nome": "Armadura de Placas", "material": "Aço Polido", "peso": "25kg", "raridade": "Raro" },
+      { "id": "7", "nome": "Elmo Viseira", "material": "Aço Gravado", "peso": "3kg", "raridade": "Incomum" }
+    ]
+  },
+  {
+    "title": "Escudos",
+    "data": [
+      { "id": "8", "nome": "Escudo Redondo", "material": "Madeira + Couro", "peso": "4kg", "raridade": "Comum" },
+      { "id": "9", "nome": "Escudo de Torre", "material": "Carvalho Reforçado", "peso": "7kg", "raridade": "Incomum" },
+      { "id": "10", "nome": "Broquel de Aço", "material": "Aço Maciço", "peso": "2.5kg", "raridade": "Raro" }
+    ]
+  },
+  {
+    "title": "Acessórios",
+    "data": [
+      { "id": "11", "nome": "Luvas de Placas", "material": "Aço Articulado", "peso": "1.5kg", "raridade": "Incomum" },
+      { "id": "12", "nome": "Capa do Cavaleiro", "material": "Veludo + Seda", "peso": "0.8kg", "raridade": "Raro" },
+      { "id": "13", "nome": "Botas de Couro", "material": "Couro Curtido", "peso": "1.1kg", "raridade": "Comum" }
+    ]
+  }
+]
